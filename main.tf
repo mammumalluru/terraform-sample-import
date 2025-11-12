@@ -3,7 +3,7 @@ resource "aws_instance" "HelloWorld" {
   instance_type = "t3.micro"
 
   tags = {
-    Name = "HelloWorld"
+    Name = "HelloWorld program"
   }
 }
 
